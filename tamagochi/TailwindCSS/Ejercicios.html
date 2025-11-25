@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios Tutorial</title>
+    <link href="/src/style.css" rel="stylesheet" /> 
+</head>
+
+<body>
+    <h1 class="text-center mt-6 text-4xl font-black bg-gradient-to-r from-blue-600 via-purple-600 to-indigo-600 bg-clip-text text-transparent font-serif">Ejercicios Tutorial</h1>
+    <p class="text-center mt-3 text-lg text-gray-700 dark:text-gray-300 font-medium">Aquí te mostraré los 10 ejercicios para practicar Tailwind CSS</p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 p-4">
+        <div id="1">
+            <h2 class="text-xl font-bold mb-4">Ejercicio 1</h2>
+            <div class="p-8 rounded-xl bg-indigo-50 dark:bg-indigo-950 text-indigo-900 dark:text-indigo-100 shadow-lg transition-all duration-300
+                      peer-checked:bg-indigo-950 peer-checked:text-indigo-100 hover:shadow-xl hover:bg-indigo-100 dark:hover:bg-indigo-900">
+                <p class="text-sm font-bold tracking-wider text-brand uppercase">Ejercicio 1</p>
+                <h3 class="mt-2 text-3xl font-black leading-tight font-serif">Primer diseño con utilidades</h3>
+                <p class="mt-3 max-w-prose text-sm text-indigo-700 dark:text-indigo-300 peer-checked:text-indigo-200 leading-relaxed font-medium">
+                    Define un token de marca, usa <code class="bg-brand/20 text-brand px-2 py-1 rounded font-mono">text-brand</code> y combina utilidades (<code class="bg-purple-100 text-purple-700 px-1 rounded font-mono">p</code>,
+                    <code class="bg-purple-100 text-purple-700 px-1 rounded font-mono">gap</code>,
+                    <code class="bg-purple-100 text-purple-700 px-1 rounded font-mono">max-w</code>) para estructurar el contenido.
+                </p>
+                <div class="mt-6 flex flex-wrap gap-4">
+                    <button class="btn btn-brand hover:scale-110 hover:rotate-1 transition-all">Empezar ahora</button>
+                    <a href="https://tailwindcss.com/docs" target="_blank"
+                        class="btn border-2 border-brand/50 text-brand bg-transparent hover:bg-brand/15 hover:border-brand hover:shadow-lg transition-all">
+                        Ver documentación
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div id="2">
+            <h2 class="text-xl font-bold mb-4">Ejercicio 2</h2>
+            <section class="card">
+                <p class="text-sm font-semibold tracking-wide text-brand mb-2">Ejercicio 2</p>
+                <p class="text-sm text-gray-600 dark:text-gray-300">
+                    Refuerza la composicion de utilidades creando una familia de botones reutilizable dentro de
+                    <code>@layer components</code>.
+                </p>
+                <ol class="list-decimal list-inside text-sm text-gray-600 dark:text-gray-300 space-y-1 mt-3">
+                    <li>Declara <code>.btn</code> como base (alineacion, padding, radio, tipografia y transiciones)
+                        usando <code>@apply</code>.</li>
+                    <li>Anade variantes <code>.btn-brand</code>, <code>.btn-ghost</code> y <code>.btn-danger</code>
+                        sumando colores, borders y estados <code>hover</code>.</li>
+                    <li>Incluye un ring accesible con <code>focus-visible:</code> para toda la familia reutilizando
+                        utilidades en el HTML.</li>
+                </ol>
+                <div class="mt-4 rounded-xl border-2 border-dashed border-purple-200 dark:border-purple-700 p-5 bg-purple-50/30 dark:bg-purple-900/10">
+                    <p class="text-xs text-purple-600 dark:text-purple-400 font-semibold mb-3 font-mono">PREVIEW BUTTONS</p>
+                    <div class="mt-3 flex flex-wrap gap-4">
+                        <button class="btn hover:bg-gray-100 hover:scale-105 transition-all font-semibold">Base</button>
+                        <button class="btn btn-brand hover:shadow-lg hover:scale-105 transition-all font-semibold">Primario</button>
+                        <button class="btn text-brand border-2 border-brand/40 bg-transparent hover:bg-brand/10 hover:border-brand/70 hover:scale-105 transition-all font-semibold">Secundario</button>
+                        <button
+                            class="btn bg-rose-100 text-rose-700 border-2 border-rose-300 hover:bg-rose-200 hover:border-rose-400 hover:scale-105 transition-all font-semibold">Alerta</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+        
+        <div id="3">
+            <h2 class="text-xl font-bold mb-4">Ejercicio 3</h2>
+            <div class="p-6 rounded-xl bg-emerald-50 dark:bg-emerald-950 border-2 border-emerald-200 dark:border-emerald-800 shadow-lg transition-all duration-500 hover:border-emerald-400 hover:shadow-2xl hover:bg-emerald-100 dark:hover:bg-emerald-900 hover:-rotate-1">
+                <p class="text-xs font-black tracking-widest text-brand uppercase">Ejercicio 3</p>
+                <h3 class="mt-2 text-2xl font-black leading-tight font-sans">Tarjeta con variantes y breakpoints</h3>
+                <p class="mt-3 text-sm text-emerald-700 dark:text-emerald-300 leading-relaxed font-medium">
+                    Practica cómo encadenar variantes (<code class="bg-violet-100 text-violet-700 px-1.5 py-0.5 rounded font-mono text-xs">hover</code>, <code class="bg-blue-100 text-blue-700 px-1.5 py-0.5 rounded font-mono text-xs">focus-visible</code>, <code class="bg-green-100 text-green-700 px-1.5 py-0.5 rounded font-mono text-xs">active</code>, 
+                    <code class="bg-gray-100 text-gray-700 px-1.5 py-0.5 rounded font-mono text-xs">dark</code> y <code class="bg-orange-100 text-orange-700 px-1.5 py-0.5 rounded font-mono text-xs">sm/md</code>) para dar feedback accesible y responsive.
+                </p>
+                <div class="mt-4 flex flex-col md:flex-row items-start md:items-center gap-4">
+                    <div class="flex-1">
+                        <p class="text-xs font-semibold tracking-wide text-brand uppercase">Estado beta</p>
+                        <h4 class="mt-1 text-lg font-bold">Dashboard adaptable</h4>
+                        <p class="mt-1 text-xs text-gray-600 dark:text-gray-300">
+                            Combina breakpoints con estados de interacción.
+                        </p>
+                    </div>
+                    <button class="btn btn-brand focus-visible:outline-4 focus-visible:outline-offset-3 focus-visible:outline-emerald-400 active:-translate-y-1 md:active:scale-90 transition-all transform hover:rotate-3 hover:shadow-xl font-bold">
+                        Probar demo
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div id="4">
+            <h2 class="text-xl font-bold mb-4">Ejercicio 4</h2>
+            <div class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-gray-200 dark:border-gray-800 shadow transition">
+                <p class="text-xs font-semibold tracking-wide text-brand uppercase">Ejercicio 4</p>
+                <h3 class="mt-2 text-2xl font-extrabold leading-tight">Mini biblioteca de estilos (v4.1)</h3>
+                <p class="mt-3 text-sm text-gray-600 dark:text-gray-300">
+                    Crear tokens de marca con <code>@theme</code> y componentes reutilizables en <code>@layer components</code>.
+                </p>
+                <div class="mt-4 space-y-3">
+                    <div class="flex flex-wrap gap-3">
+                        <span class="inline-flex items-center gap-1 px-4 py-2 text-xs font-black rounded-full bg-gradient-to-r from-brand/20 to-purple-100 text-brand border-2 border-brand/30 hover:scale-110 transition-all cursor-default">Token personalizado</span>
+                        <span class="inline-flex items-center gap-1 px-4 py-2 text-xs font-black rounded-full bg-gradient-to-r from-teal-100 to-cyan-100 text-teal-800 border-2 border-teal-300 hover:scale-110 transition-all cursor-default">Accesible</span>
+                    </div>
+                    <div class="p-5 bg-gradient-to-br from-blue-50 to-purple-50 dark:from-slate-800 dark:to-purple-900/20 border-2 border-blue-200 dark:border-slate-600 shadow-xl rounded-2xl hover:shadow-2xl transition-all">
+                        <h4 class="text-xl font-black mb-3 text-blue-900 dark:text-blue-100 font-serif">Panel con tokens y componentes</h4>
+                        <p class="text-sm text-blue-700 dark:text-blue-300 leading-relaxed font-medium">
+                            Este bloque usa <code class="bg-violet-200 text-violet-800 px-2 py-1 rounded-lg font-mono">@theme</code> y componentes en <code class="bg-pink-200 text-pink-800 px-2 py-1 rounded-lg font-mono">@layer components</code>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="5">
+            <h2 class="text-xl font-bold mb-4">Ejercicio 5</h2>
+            <div class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-gray-200 dark:border-gray-800 shadow transition">
+                <p class="text-xs font-semibold tracking-wide text-brand uppercase">Ejercicio 5</p>
+                <h3 class="mt-2 text-2xl font-extrabold leading-tight">Tarjeta de suscripción interactiva</h3>
+                <p class="mt-3 text-sm text-gray-600 dark:text-gray-300">
+                    Crear un formulario interactivo usando <code>group</code>, <code>peer</code> y <code>@container</code>.
+                </p>
+                <div class="mt-4 border border-dashed border-gray-300 dark:border-gray-700 rounded-lg p-4">
+                    <div class="@container group rounded-2xl bg-gradient-to-r from-cyan-50 to-blue-50 dark:from-slate-800 dark:to-cyan-900/20 border-2 border-cyan-200 dark:border-cyan-700 p-5 transition-all hover:border-cyan-400 hover:shadow-lg hover:from-cyan-100 hover:to-blue-100">
+                        <div class="flex items-center justify-between">
+                            <p class="text-base font-bold text-cyan-800 dark:text-cyan-200 font-mono">Newsletter semanal</p>
+                            <span class="inline-flex items-center gap-1 rounded-full bg-gradient-to-r from-brand/15 to-cyan-200 text-brand px-4 py-1.5 text-xs font-black transition-all group-hover:from-brand group-hover:to-cyan-500 group-hover:text-white group-hover:scale-110 group-hover:rotate-3">
+                                Nuevo
+                            </span>
+                        </div>
+                        <div class="mt-4 @md:flex @md:items-center @md:gap-4">
+                            <input type="email" class="peer w-full rounded-xl border-2 border-cyan-300 dark:border-cyan-600 bg-white dark:bg-slate-800 px-4 py-3 text-sm placeholder-cyan-400 focus:outline-none focus:ring-4 focus:ring-cyan-200 focus:border-cyan-500 invalid:border-red-400 invalid:focus:ring-red-100 font-medium transition-all" placeholder="tu@email.com" required>
+                            <button class="mt-3 @md:mt-0 btn btn-brand hover:bg-cyan-600 hover:scale-105 hover:rotate-1 transition-all font-bold shadow-lg">Suscribirme</button>
+                        </div>
+                        <p class="mt-2 text-sm text-red-600 invisible peer-invalid:visible">Revisa el formato del correo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="6">
+            <h2 class="text-xl font-bold mb-4">Ejercicio 6</h2>
+            <div class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-gray-200 dark:border-gray-800 shadow transition">
+                <p class="text-xs font-semibold tracking-wide text-brand uppercase">Ejercicio 6</p>
+                <h3 class="mt-2 text-2xl font-extrabold leading-tight">Ficha de producto con utilidades</h3>
+                <p class="mt-3 text-sm text-gray-600 dark:text-gray-300">
+                    Construye una ficha de producto 100% con utilidades de Tailwind que sea responsiva y accesible.
+                </p>
+                <div class="mt-4 border border-dashed border-gray-300 dark:border-gray-700 rounded-lg p-4">
+                    <article class="grid gap-4 md:grid-cols-[auto,1fr] items-start rounded-2xl bg-gradient-to-br from-amber-50 to-orange-50 dark:from-slate-800 dark:to-amber-900/20 p-5 shadow-xl border border-amber-200 dark:border-amber-700 hover:shadow-2xl transition-all">
+                        <figure class="size-24 rounded-xl bg-gradient-to-br from-amber-300 via-orange-200 to-yellow-200 dark:from-amber-600 dark:via-orange-500 dark:to-yellow-400 shadow-lg border border-amber-300"></figure>
+                        <div>
+                            <div class="flex flex-wrap items-center gap-3 text-xs font-black uppercase tracking-wider">
+                                <span class="px-3 py-1.5 rounded-full bg-gradient-to-r from-orange-200 to-yellow-200 text-orange-800 border border-orange-300 font-mono">🎨 UI Kit</span>
+                                <span class="px-3 py-1.5 rounded-full border-2 border-emerald-400 text-emerald-800 bg-emerald-100 dark:bg-emerald-900/30 dark:text-emerald-300 dark:border-emerald-600 font-mono">✅ En stock</span>
+                            </div>
+                            <h4 class="mt-3 text-xl font-black text-orange-900 dark:text-orange-100 font-serif">Component Pack Pro</h4>
+                            <p class="mt-2 text-sm text-orange-700 dark:text-orange-300 leading-relaxed font-medium">Ficha premium creada exclusivamente con utilidades de Tailwind CSS.</p>
+                            <div class="mt-4 flex flex-wrap gap-3">
+                                <button class="btn btn-brand text-sm hover:bg-orange-600 hover:scale-110 hover:rotate-2 transition-all font-bold shadow-lg">💳 Comprar</button>
+                                <button class="btn border-2 border-orange-300 text-orange-700 dark:text-orange-200 hover:bg-orange-100 dark:border-orange-600 dark:hover:bg-orange-900/30 text-sm hover:scale-105 transition-all font-bold">👀 Vista previa</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+        
+        <div id="7">
+            <h2 class="text-xl font-bold mb-4">Ejercicio 7</h2>
+            <div class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-gray-200 dark:border-gray-800 shadow transition">
+                <p class="text-xs font-semibold tracking-wide text-brand uppercase">Ejercicio 7</p>
+                <h3 class="mt-2 text-2xl font-extrabold leading-tight">Toggle de tema accesible</h3>
+                <p class="mt-3 text-sm text-gray-600 dark:text-gray-300">
+                    Construye un selector de tema con tres opciones: Claro, Oscuro y Sistema con persistencia.
+                </p>
+                <div class="mt-5 border-2 border-dashed border-gray-200 dark:border-gray-600 rounded-xl p-6 bg-gradient-to-br from-indigo-50/50 to-purple-50/50 dark:from-slate-800/50 dark:to-slate-700/50">
+                    <fieldset class="space-y-4">
+                        <legend class="text-base font-bold text-gray-900 dark:text-gray-100 mb-3">🎨 Configuración de tema</legend>
+                        <div class="flex flex-wrap gap-3 text-sm">
+                            <input class="sr-only" type="radio" name="theme" id="theme-light" value="light">
+                            <label for="theme-light" class="cursor-pointer rounded-xl border-2 border-yellow-200 px-4 py-2.5 text-yellow-800 bg-yellow-50 hover:bg-yellow-100 dark:border-yellow-600 dark:bg-yellow-900/20 dark:text-yellow-300 dark:hover:bg-yellow-900/40 transition-all transform hover:scale-105 font-medium">☀️ Claro</label>
+                            <input class="sr-only" type="radio" name="theme" id="theme-dark" value="dark">
+                            <label for="theme-dark" class="cursor-pointer rounded-xl border-2 border-slate-300 px-4 py-2.5 text-slate-700 bg-slate-100 hover:bg-slate-200 dark:border-slate-500 dark:bg-slate-800 dark:text-slate-200 dark:hover:bg-slate-700 transition-all transform hover:scale-105 font-medium">🌙 Oscuro</label>
+                            <input class="sr-only" type="radio" name="theme" id="theme-system" value="system">
+                            <label for="theme-system" class="cursor-pointer rounded-xl border-2 border-blue-200 px-4 py-2.5 text-blue-800 bg-blue-50 hover:bg-blue-100 dark:border-blue-600 dark:bg-blue-900/20 dark:text-blue-300 dark:hover:bg-blue-900/40 transition-all transform hover:scale-105 font-medium">💻 Sistema</label>
+                        </div>
+                    </fieldset>
+                    <div class="mt-6 rounded-2xl bg-gradient-to-r from-white to-gray-100 dark:from-slate-900 dark:to-slate-800 p-6 shadow-lg border-2 border-gray-100 dark:border-slate-600 transition-all duration-300">
+                        <p class="text-xs font-bold uppercase tracking-wider text-brand mb-2">🕰️ Vista previa en tiempo real</p>
+                        <h4 class="mt-2 text-xl font-black text-gray-900 dark:text-gray-100">Tarjeta adaptable al tema</h4>
+                        <p class="mt-3 text-sm text-gray-700 dark:text-gray-300 leading-relaxed">Este componente cambia automáticamente entre modo claro y oscuro usando las utilidades avanzadas de Tailwind CSS.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="8">
+            <h2 class="text-xl font-bold mb-4">Ejercicio 8</h2>
+            <div class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-gray-200 dark:border-gray-800 shadow transition">
+                <p class="text-xs font-semibold tracking-wide text-brand uppercase">Ejercicio 8</p>
+                <h3 class="mt-2 text-2xl font-extrabold leading-tight">Panel de utilidades frecuentes</h3>
+                <p class="mt-3 text-sm text-gray-600 dark:text-gray-300">
+                    Cuadrícula responsiva de tarjetas "cheat-sheet" con las utilidades más usadas.
+                </p>
+                <div class="mt-5 border-2 border-dashed border-gray-200 dark:border-gray-600 rounded-xl p-6 bg-gradient-to-br from-green-50/30 to-blue-50/30 dark:from-slate-800/30 dark:to-slate-700/30">
+                    <div class="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+                        <article class="group rounded-xl bg-white dark:bg-slate-900 border-2 border-orange-100 dark:border-orange-900/30 p-4 shadow-lg hover:shadow-xl transition-all hover:-translate-y-1">
+                            <p class="text-xs font-bold text-orange-600 dark:text-orange-400 uppercase tracking-wider mb-2">📏 Spacing</p>
+                            <h4 class="text-base font-black text-gray-900 dark:text-gray-100 mb-3">Gap y padding</h4>
+                            <div class="grid grid-cols-3 gap-3">
+                                <div class="rounded-lg bg-orange-100 dark:bg-orange-900/30 p-2 text-xs text-center font-mono font-bold text-orange-800 dark:text-orange-300">p-2</div>
+                                <div class="rounded-lg bg-orange-200 dark:bg-orange-800/30 px-3 py-2 text-xs text-center font-mono font-bold text-orange-900 dark:text-orange-200">px-6</div>
+                                <div class="rounded-lg bg-orange-300 dark:bg-orange-700/30 p-2 text-xs text-center font-mono font-bold text-orange-900 dark:text-orange-100">custom</div>
+                            </div>
+                        </article>
+                        <article class="group rounded-xl bg-white dark:bg-slate-900 border-2 border-purple-100 dark:border-purple-900/30 p-4 shadow-lg hover:shadow-xl transition-all hover:-translate-y-1">
+                            <p class="text-xs font-bold text-purple-600 dark:text-purple-400 uppercase tracking-wider mb-2">🔤 Typography</p>
+                            <h4 class="text-base font-black text-gray-900 dark:text-gray-100 mb-3">Escalas consistentes</h4>
+                            <div class="space-y-2">
+                                <p class="text-xs text-purple-500 uppercase font-bold tracking-wide">Extra Small</p>
+                                <p class="text-sm text-purple-700 dark:text-purple-300 font-semibold">Small Text</p>
+                                <p class="text-xl font-black text-purple-900 dark:text-purple-100">Large Title</p>
+                            </div>
+                        </article>
+                        <article class="group rounded-xl bg-white dark:bg-slate-900 border-2 border-blue-100 dark:border-blue-900/30 p-4 shadow-lg hover:shadow-xl transition-all hover:-translate-y-1 md:col-span-2 xl:col-span-1">
+                            <p class="text-xs font-bold text-blue-600 dark:text-blue-400 uppercase tracking-wider mb-2">🎨 Layout</p>
+                            <h4 class="text-base font-black text-gray-900 dark:text-gray-100 mb-3">Flex y tamaños</h4>
+                            <div class="aspect-video w-full overflow-hidden rounded-xl dark:from-blue-800/50 dark:via-purple-800/50 dark:to-pink-800/50 shadow-inner border border-blue-100 dark:border-blue-700"></div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="9">
+            <h2 class="text-xl font-bold mb-4">Ejercicio 9</h2>
+            <div class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-gray-200 dark:border-gray-800 shadow transition">
+                <p class="text-xs font-semibold tracking-wide text-brand uppercase">Ejercicio 9</p>
+                <h3 class="mt-2 text-2xl font-extrabold leading-tight">Guión editorial con jerarquía</h3>
+                <p class="mt-3 text-sm text-gray-600 dark:text-gray-300">
+                    Redacta un fragmento editorial aplicando escala tipográfica coherente y buen ritmo de línea.
+                </p>
+                <div class="mt-5 border-2 border-dashed border-gray-200 dark:border-gray-600 rounded-xl p-6 bg-gradient-to-br from-amber-50/40 to-orange-50/40 dark:from-amber-900/20 dark:to-orange-900/20">
+                    <article class="max-w-2xl space-y-6">
+                        <div class="flex items-center gap-2">
+                            <div class="size-2 rounded-full bg-brand"></div>
+                            <p class="text-xs font-black tracking-[0.25em] text-brand uppercase">📰 Editorial Premium</p>
+                        </div>
+                        <h4 class="text-3xl font-black leading-tight text-gray-900 dark:text-gray-100 tracking-tight">Diseña una voz consistente y profesional</h4>
+                        <p class="text-lg text-gray-800/95 dark:text-gray-200/95 leading-relaxed font-medium">Una tipografía equilibrada, una paleta de colores armoniosa y un espaciado consistente facilitan la lectura y generan confianza en tus usuarios.</p>
+                        <p class="text-base leading-loose text-gray-700 dark:text-gray-300">
+                            Empieza por establecer una jerarquía visual clara entre título principal, subtitulos y texto de cuerpo. Mantén siempre el ancho de línea controlado con 
+                            <span class="rounded-lg bg-rose-100 text-rose-800 px-2 py-1 font-semibold border border-rose-200">medidas de lectura cómodas y accesibles</span> para mejorar la experiencia de usuario.
+                        </p>
+                        <blockquote class="border-l-[6px] border-brand/60 pl-6 py-3 italic text-gray-700 dark:text-gray-300 bg-brand/5 rounded-r-lg">
+                            “La tipografía clara y los colores coherentes comunican profesionalismo y atención al detalle, incluso en los proyectos más simples.”
+                        </blockquote>
+                        <div class="pt-4 border-t border-gray-200 dark:border-gray-700">
+                            <p class="text-xs text-gray-500 dark:text-gray-400 font-medium">Consejo: Usa max-w-prose y leading-relaxed para mejorar la legibilidad</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+        
+        <div id="10">
+            <h2 class="text-xl font-bold mb-4">Ejercicio 10</h2>
+            <div class="p-6 rounded-xl bg-white dark:bg-slate-900 border border-gray-200 dark:border-gray-800 shadow transition">
+                <p class="text-xs font-semibold tracking-wide text-brand uppercase">Ejercicio 10</p>
+                <h3 class="mt-2 text-2xl font-extrabold leading-tight">Landing multiplataforma de videojuegos</h3>
+                <p class="mt-3 text-sm text-gray-600 dark:text-gray-300">
+                    Proyecto realista completo: landing que capte suscriptores y muestre catálogo por plataforma, calendario de torneos y más.
+                </p>
+                <div class="mt-5 border-2 border-dashed border-gray-200 dark:border-gray-600 rounded-xl p-6 bg-gradient-to-br from-indigo-50/50 to-purple-50/50 dark:from-slate-800/50 dark:to-slate-700/50">
+                    <div class="space-y-5">
+                        <div class="grid gap-4 md:grid-cols-2">
+                            <div class="group rounded-xl bg-gradient-to-br from-purple-600/30 via-blue-600/30 to-green-500/30 p-5 shadow-lg border border-purple-200/50 dark:border-purple-700/50 hover:shadow-xl transition-all hover:scale-105">
+                                <div class="flex items-center gap-3 mb-3">
+                                    <div class="size-3 rounded-full bg-white shadow-md"></div>
+                                    <h5 class="font-black text-white text-lg">🎮 Hero Gaming</h5>
+                                </div>
+                                <p class="text-sm text-purple-100 font-medium">Sección principal con llamada a la acción impactante</p>
+                                <div class="mt-3 flex gap-1">
+                                    <div class="h-1 w-6 bg-white/60 rounded"></div>
+                                    <div class="h-1 w-4 bg-white/40 rounded"></div>
+                                    <div class="h-1 w-8 bg-white/80 rounded"></div>
+                                </div>
+                            </div>
+                            <div class="group rounded-xl bg-gradient-to-br from-orange-600/30 via-red-600/30 to-pink-500/30 p-5 shadow-lg border border-orange-200/50 dark:border-orange-700/50 hover:shadow-xl transition-all hover:scale-105">
+                                <div class="flex items-center gap-3 mb-3">
+                                    <div class="size-3 rounded-full bg-white shadow-md"></div>
+                                    <h5 class="font-black text-white text-lg">📺 Catalog Pro</h5>
+                                </div>
+                                <p class="text-sm text-orange-100 font-medium">Catálogo interactivo con filtros avanzados por plataforma</p>
+                                <div class="mt-3 grid grid-cols-4 gap-1">
+                                    <div class="h-2 bg-white/60 rounded"></div>
+                                    <div class="h-2 bg-white/80 rounded"></div>
+                                    <div class="h-2 bg-white/40 rounded"></div>
+                                    <div class="h-2 bg-white/70 rounded"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="rounded-2xl bg-gradient-to-r from-slate-100 to-gray-100 dark:from-slate-900 dark:to-slate-800 p-6 shadow-lg border-2 border-gray-200/50 dark:border-slate-600/50">
+                            <div class="flex items-center gap-3 mb-4">
+                                <div class="flex gap-1">
+                                    <div class="size-2 rounded-full bg-green-500"></div>
+                                    <div class="size-2 rounded-full bg-yellow-500"></div>
+                                    <div class="size-2 rounded-full bg-red-500"></div>
+                                </div>
+                                <h5 class="font-black text-gray-900 dark:text-gray-100 text-lg">⚙️ Suite Completa de Funcionalidades</h5>
+                            </div>
+                            <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4 text-sm">
+                                <div class="flex items-center gap-2">
+                                    <div class="size-2 rounded-full bg-blue-500"></div>
+                                    <span class="text-gray-700 dark:text-gray-300 font-medium">📅 Calendario de torneos</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <div class="size-2 rounded-full bg-green-500"></div>
+                                    <span class="text-gray-700 dark:text-gray-300 font-medium">🏆 Sistema de ranking</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <div class="size-2 rounded-full bg-purple-500"></div>
+                                    <span class="text-gray-700 dark:text-gray-300 font-medium">📰 Portal de prensa</span>
+                                </div>
+                                <div class="flex items-center gap-2">
+                                    <div class="size-2 rounded-full bg-orange-500"></div>
+                                    <span class="text-gray-700 dark:text-gray-300 font-medium">♿ Accesibilidad total</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
+<style type="text/tailwindcss">
+    /* Tokens del tema: solo variables y/o @keyframes dentro de @theme */
+  @layer theme {
+    @theme {
+      --color-brand: #7c3aed;
+    }
+  }
+
+  /* Hace que dark: responda a .dark en el árbol */
+  @custom-variant dark (&:where(.dark *));
+
+  /* Componentes: usa CSS directo en lugar de @apply para las esquinas, etc. */
+  @layer components {
+    .btn {
+      /* Equivalente a: inline-flex items-center justify-center px-4 py-2 font-medium shadow-sm transition */
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding-inline: 1rem;   /* px-4 */
+      padding-block: 0.5rem;  /* py-2 */
+      font-weight: 500;
+      box-shadow: var(--shadow-sm);
+      transition: all 150ms;
+      border-radius: 0.5rem;  /* rounded-lg */
+      outline: none;          /* focus:outline-none */
+    }
+    .btn:focus-visible {
+      outline-width: 2px;          /* focus-visible:outline-2 */
+      outline-offset: 2px;         /* focus-visible:outline-offset-2 */
+      outline-color: var(--color-brand); /* focus-visible:outline-brand */
+      outline-style: solid;
+    }
+    .btn-brand {
+      /* Equivalente a: bg-brand text-white hover:bg-brand/90 */
+      background-color: var(--color-brand);
+      color: white;
+      background-image: linear-gradient(135deg, var(--color-brand), #8b5cf6);
+    }
+    @media (hover: hover) {
+      .btn-brand:hover {
+        /* aproximación al /90; usa oklch si prefieres precisión */
+        filter: brightness(1.1) saturate(1.2);
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(124, 58, 237, 0.3);
+      }
+    }
+
+    .card {
+      /* p-4 bg-white rounded-lg shadow-md border border-gray-200 dark:bg-slate-800 dark:border-slate-700 */
+      padding: 1rem;
+      background-color: white;
+      border-radius: 0.5rem;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--color-gray-200);
+    }
+    .dark .card {
+      background-color: var(--color-slate-800);
+      border-color: var(--color-slate-700);
+    }
+
+    .card-title {
+      /* text-lg font-semibold mb-2 */
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-semibold);
+      margin-bottom: 0.5rem;
+    }
+    
+    .badge {
+      /* Custom badge with gradient */
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      padding: 0.5rem 1rem;
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border-radius: 9999px;
+      background: linear-gradient(135deg, var(--color-brand), #ec4899);
+      color: white;
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      transition: all 0.3s ease;
+    }
+    
+    .badge:hover {
+      transform: scale(1.1) rotate(3deg);
+      box-shadow: 0 8px 16px rgba(124, 58, 237, 0.4);
+    }
+  }
+</style>
